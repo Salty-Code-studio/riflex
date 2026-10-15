@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RIFLEX — Bass-built / late-night sound</title>
+  <meta name="description" content="Ri-Flex. Bass, trap and hip-hop out of Rotterdam. BASSHEAD vol. 1 out now." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#0b0908" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jacquard+24&family=Grenze+Gotisch:wght@500;700;900&family=Mrs+Saint+Delafield&family=IM+Fell+English+SC&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=22" />
+</head>
+<body>
+
+  <!-- 0 · SOUND-ON ENTRY -->
+  <div class="gate" id="gate" role="dialog" aria-label="Enter FLEXLAND">
+    <div class="gate__cone" aria-hidden="true"><span></span><span></span><span></span></div>
+    <p class="gate__title">Turn it up</p>
+    <button class="btn btn--red gate__enter" id="gateEnter">Tap to enter</button>
+    <button class="gate__skip" id="gateSkip">enter without sound</button>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__mark" aria-label="RIFLEX home">RIFLEX</a>
+    <button class="nav__links" id="linksOpen" aria-haspopup="dialog">Links</button>
+  </header>
+
+  <!-- LINKS SHEET -->
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Links" hidden>
+    <button class="sheet__close" id="linksClose" aria-label="Close links">Close ✕</button>
+    <p class="label">All of FLEXLAND</p>
+    <ul class="sheet__list">
+      <li><a href="https://open.spotify.com/artist/6dYNLgK4Zt7mfM3GdxnUAr" target="_blank" rel="noopener">Spotify <span>↗</span></a></li>
+      <li><a href="https://music.apple.com/us/artist/ri-flex/1630501943" target="_blank" rel="noopener">Apple Music <span>↗</span></a></li>
+      <li><a href="https://instagram.com/ri_flex" target="_blank" rel="noopener">Instagram <span>↗</span></a></li>
+      <li><a href="https://instagram.com/flexaholicmixtape" target="_blank" rel="noopener">Flexaholic Mixtape <span>↗</span></a></li>
+      <li><a href="https://www.youtube.com/results?search_query=Ri-Flex+BASSHEAD" target="_blank" rel="noopener">YouTube <span>↗</span></a></li>
+      <li><a href="https://www.tiktok.com/search?q=Ri-Flex%20BASSHEAD" target="_blank" rel="noopener">TikTok <span>↗</span></a></li>
+    </ul>
+  </div>
+
+  <main id="top">
+    <svg class="string" id="string" aria-hidden="true"><path id="stringPath" /></svg>
+
+    <!-- 1 · HERO -->
+    <section class="hero" id="hero">
+      <picture class="hero__img">
+        <source media="(max-width: 760px)" srcset="assets/img/hero-tall.webp" />
+        <img src="assets/img/hero-wide.webp" alt="Silhouette of Ri-Flex in front of a white star, red smoke" />
+      </picture>
+      <div class="hero__copy">
+        <p class="label hero__kicker">Ri-Flex · Rotterdam</p>
+        <h1 class="hero__mark distress" aria-label="Riflex">RIFLEX</h1>
+        <span class="sig hero__sig" data-knot aria-hidden="true">Riflex</span>
+        <p class="tagline">Bass-built / late-night sound</p>
+        <div class="hero__cta">
+          <button class="btn btn--red" data-play="basshead:0">▶ Play BASSHEAD vol. 1</button>
+          <a class="link" href="#music">All releases ↓</a>
+        </div>
+      </div>
+      <button class="hero__ticker" data-play="salt-life:0">
+        <i></i> New single — <strong>SALT LIFE</strong> ft. dillone stallone
+      </button>
+    </section>
+
+    <!-- 2 · MUSIC NOW -->
+    <section class="music" id="music">
+      <div class="music__bgword" aria-hidden="true" id="bgWord">Basshead</div>
+      <header class="music__head">
+        <p class="label">Now playing in FLEXLAND</p>
+        <h2 class="h-display">Latest</h2>
+      </header>
+
+      <div class="stage" id="stage">
+        <div class="stage__cards" id="cards" aria-label="Releases" role="listbox"></div>
+        <img class="stage__ray" src="assets/img/ray-white-cut.webp" alt="" aria-hidden="true" />
+        <button class="stage__nav stage__nav--prev" id="prev" aria-label="Previous release">‹</button>
+        <button class="stage__nav stage__nav--next" id="next" aria-label="Next release">›</button>
+      </div>
+
+      <div class="release" id="release" data-knot>
+        <div class="release__meta">
+          <p class="label" id="relKind">Album · 2026</p>
+          <h3 class="release__title" id="relTitle">BASSHEAD vol. 1</h3>
+          <p class="release__by" id="relBy">Ri-Flex</p>
+          <a class="link link--red" id="relSpotify" href="#" target="_blank" rel="noopener">♥ Save on Spotify ↗</a>
+        </div>
+        <ol class="tracks" id="tracks"></ol>
+      </div>
+    </section>
+
+    <!-- 3 · VISUAL BREAK -->
+    <section class="watch" id="watch">
+      <div class="film" data-knot>
+        <video id="film" src="assets/video/so-tired.mp4" poster="assets/img/so-tired-poster.jpg" muted loop playsinline preload="metadata"></video>
+        <div class="film__cap">
+          <p class="label" id="filmKind">Visualizer</p>
+          <h2 class="h-display" id="filmTitle">So Tired</h2>
+          <button class="link" id="filmSound">▶ Sound on</button>
+        </div>
+      </div>
+      <div class="watch__next">
+        <button class="clip is-active" data-film="so-tired"><video src="assets/video/so-tired.mp4" poster="assets/img/so-tired-poster.jpg" muted playsinline preload="metadata"></video><span>So Tired · visualizer</span></button>
+        <button class="clip" data-film="basshead"><video src="assets/video/basshead-clip.mp4" poster="assets/img/basshead-poster.jpg" muted playsinline preload="metadata"></video><span>BASSHEAD · clip</span></button>
+      </div>
+    </section>
+
+    <!-- 4 · WHO IS RAY -->
+    <section class="ray" id="ray">
+      <div class="ray__spot" aria-hidden="true"></div>
+      <div class="ray__smoke" aria-hidden="true"><span></span><span></span><span></span></div>
+      <figure class="ray__fig"><img src="assets/img/ray-spot.webp" alt="Ri-Flex under a single red light, hand at his neck" /></figure>
+
+      <figure class="pola pola--1"><img src="assets/img/pola-1.webp" alt="Ri-Flex with friends on a night out" /><figcaption>the night shift</figcaption></figure>
+      <figure class="pola pola--2" data-knot><img src="assets/img/pola-2.webp" alt="Ri-Flex next to a vintage Mercedes at night" /><figcaption>the Benz</figcaption></figure>
+      <figure class="pola pola--3"><img src="assets/img/pola-3.webp" alt="Ri-Flex walking down a Rotterdam street" /><figcaption>Rotterdam</figcaption></figure>
+      <figure class="pola pola--4" data-knot><img src="assets/img/pola-4.webp" alt="Ri-Flex with a coffee, reading" /><figcaption>off duty</figcaption></figure>
+
+      <div class="ray__copy">
+        <p class="label">Who is Ray</p>
+        <p class="ray__lines">
+          <span>Ri-Flex. Ray to the ones who know.</span>
+          <span>Bass, trap and hip-hop out of Rotterdam.</span>
+          <span>Founder of 2SO Records. Built loud, made for late nights.</span>
+        </p>
+        <span class="sig" data-knot>Ray</span>
+      </div>
+    </section>
+
+    <!-- interlude -->
+    <section class="interlude" aria-label="Rotterdam to everywhere">
+      <div class="interlude__frame"><img src="assets/img/pagoda-red-lowangle.webp" alt="Ri-Flex sitting on temple steps, low angle, red grade" /></div>
+      <p class="interlude__line tagline">Rotterdam → everywhere</p>
+    </section>
+
+    <!-- 5 · THE ARCHIVE -->
+    <section class="archive" id="archive">
+      <img class="archive__bg" src="assets/img/speaker-cable-still-life.webp" alt="" aria-hidden="true" />
+      <header class="archive__head">
+        <p class="label">The archive · 2023 → now</p>
+        <h2 class="h-display">Where it started</h2>
+        <p class="hint">Pick a sleeve, drop it on the deck. Grab the record to scratch.</p>
+      </header>
+      <div class="archive__grid">
+        <div class="wall" id="wall"></div>
+        <div class="deck-wrap">
+          <div class="deck" id="deck" data-knot data-lenis-prevent>
+            <div class="deck__platter">
+              <div class="deck__vinyl" id="vinyl"><div class="deck__label" id="vinylLabel"></div></div>
+              <div class="deck__spindle"></div>
+            </div>
+            <svg class="tonearm" viewBox="0 0 1000 847" aria-hidden="true">
+              <defs>
+                <linearGradient id="chrome" x1="0" x2="1"><stop offset="0" stop-color="#5d5d5a"/><stop offset=".35" stop-color="#f2f2ec"/><stop offset=".55" stop-color="#a9a9a4"/><stop offset="1" stop-color="#3e3e3c"/></linearGradient>
+                <linearGradient id="chromeY" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a4a48"/><stop offset=".4" stop-color="#e9e9e3"/><stop offset="1" stop-color="#363634"/></linearGradient>
+                <radialGradient id="base" cx=".4" cy=".35"><stop offset="0" stop-color="#4a4442"/><stop offset=".7" stop-color="#1c1817"/><stop offset="1" stop-color="#0d0b0a"/></radialGradient>
+                <radialGradient id="gimbal" cx=".35" cy=".3"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#9a9a96"/><stop offset="1" stop-color="#2b2b29"/></radialGradient>
+                <filter id="armShadow" x="-50%" y="-50%" width="200%" height="200%"><feDropShadow id="armShadowFx" dx="-14" dy="18" stdDeviation="9" flood-color="#000" flood-opacity=".7"/></filter>
+              </defs>
+              <!-- static: base plate, arm rest, controls -->
+              <circle cx="860" cy="130" r="82" fill="url(#base)" stroke="#2f2826" stroke-width="3"/>
+              <circle cx="860" cy="130" r="60" fill="none" stroke="#3a3331" stroke-width="2"/>
+              <g transform="translate(886 590)"><rect x="-14" y="-8" width="28" height="40" rx="6" fill="url(#chrome)"/><path d="M-20 -8 h40 v-10 h-12 v6 h-16 v-6 h-12z" fill="#1a1716"/></g>
+              <g class="pitch" id="pitch" transform="translate(930 330)" role="slider" aria-label="Pitch" aria-valuemin="-8" aria-valuemax="8" aria-valuenow="0" tabindex="0">
+                <rect x="-40" y="-20" width="80" height="230" fill="transparent"/>
+                <rect x="-9" y="0" width="18" height="190" rx="9" fill="#0f0d0c" stroke="#2f2826"/>
+                <line x1="-22" y1="95" x2="-14" y2="95" stroke="#8b847a" stroke-width="2"/><line x1="14" y1="95" x2="22" y2="95" stroke="#8b847a" stroke-width="2"/>
+                <g id="pitchKnob" transform="translate(0 95)"><rect x="-17" y="-11" width="34" height="22" rx="3" fill="url(#chromeY)"/><line x1="-12" y1="0" x2="12" y2="0" stroke="#d7261e" stroke-width="2"/></g>
+                <text id="pitchRead" x="0" y="-16" text-anchor="middle" fill="#8b847a" font-size="18" font-family="IBM Plex Mono, monospace">0.0%</text>
+              </g>
+              <g class="startstop" id="startStop" role="button" aria-label="Start / stop" tabindex="0"><circle cx="120" cy="790" r="26" fill="#1a1615" stroke="#2f2826" stroke-width="2"/><circle class="led" cx="120" cy="790" r="9"/></g>
+              <!-- moving arm -->
+              <g class="tonearm__arm" filter="url(#armShadow)">
+                <rect x="828" y="10" width="64" height="74" rx="10" fill="url(#chrome)"/>
+                <rect x="828" y="30" width="64" height="5" fill="#2a2a28" opacity=".5"/>
+                <rect x="852" y="80" width="16" height="40" fill="url(#chrome)"/>
+                <circle cx="860" cy="130" r="36" fill="url(#gimbal)" stroke="#1c1c1b" stroke-width="2"/>
+                <circle cx="860" cy="130" r="12" fill="#1a1716"/>
+                <path d="M860 160 L860 590 Q860 640 828 684" fill="none" stroke="#1d1d1c" stroke-width="20" stroke-linecap="round"/>
+                <path d="M860 160 L860 590 Q860 640 828 684" fill="none" stroke="url(#chrome)" stroke-width="15" stroke-linecap="round"/>
+                <g transform="translate(822 690) rotate(32)">
+                  <path d="M-26 -8 L26 -8 L30 62 L-30 62 Z" fill="#191716" stroke="url(#chrome)" stroke-width="3"/>
+                  <path d="M28 0 Q58 2 62 -22" fill="none" stroke="url(#chrome)" stroke-width="5" stroke-linecap="round"/>
+                  <rect x="-18" y="40" width="36" height="34" rx="3" fill="#d7261e"/>
+                  <rect x="-18" y="40" width="36" height="7" fill="#8e1510"/>
+                  <path d="M0 74 L0 84" stroke="#ddd" stroke-width="3"/>
+                </g>
+              </g>
+            </svg>
+            <p class="deck__now" id="deckNow">Empty deck. Pick a record.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 · PROOF -->
+    <section class="with" id="with">
+      <div class="with__copy">
+        <p class="label">On records with</p>
+        <ul class="with__names">
+          <li>dillone stallone</li><li>$amaad</li><li>777villain</li><li>XTC7400</li><li>aug6st</li><li>Kaizzr</li><li>WIWI</li>
+        </ul>
+      </div>
+      <img class="with__img" src="assets/img/hanging-cash-crop.webp" alt="A bundle of cash hanging from a red string" data-knot data-in="49.9" data-out="52.6" />
+    </section>
+
+    <!-- 7 · SHOWS -->
+    <section class="shows" id="shows">
+      <div class="shows__band torn-b"><img src="assets/img/torn-paper-banknote-eyes.webp" alt="" aria-hidden="true" data-knot data-eye="44.8,39.7,12.5,6.8" /></div>
+      <div class="shows__body">
+        <h2 class="h-display">Shows</h2>
+        <div class="ticket" data-knot>
+          <p class="label">No dates announced yet</p>
+          <p class="ticket__line">Be first in line when they drop.</p>
+          <form class="field" data-form="notify">
+            <label class="sr" for="notifyEmail">Email</label>
+            <input id="notifyEmail" type="email" placeholder="your@email.com" required />
+            <button class="btn">Notify me</button>
+          </form>
+          <p class="form-msg" role="status"></p>
+        </div>
+        <p class="shows__book">Booking or press? <a class="link" href="https://instagram.com/ri_flex" target="_blank" rel="noopener">DM @ri_flex ↗</a></p>
+      </div>
+    </section>
+
+    <!-- 8 · JOIN -->
+    <section class="join" id="join">
+      <img class="join__bg" src="assets/img/halftone-collage-white-fit.webp" alt="" aria-hidden="true" />
+      <div class="join__inner">
+        <svg class="knot" data-knot data-last viewBox="0 0 60 40" aria-hidden="true"><path d="M30 0 C30 10 22 14 18 20 C12 30 26 34 30 24 C34 14 48 30 42 20 C38 14 30 10 30 22 L30 40"/></svg>
+        <p class="tagline">Enter</p>
+        <h2 class="join__title">FLEXLAND</h2>
+        <a class="btn btn--red btn--lg" href="https://open.spotify.com/artist/6dYNLgK4Zt7mfM3GdxnUAr" target="_blank" rel="noopener">Follow on Spotify</a>
+        <a class="btn" href="https://instagram.com/ri_flex" target="_blank" rel="noopener">Follow @ri_flex</a>
+        <form class="field field--center" data-form="join">
+          <label class="sr" for="joinEmail">Email</label>
+          <input id="joinEmail" type="email" placeholder="email for drops + shows" required />
+          <button class="btn">Join</button>
+        </form>
+        <p class="form-msg" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9 · FOOTER -->
+  <footer class="foot">
+    <span class="foot__mark">RIFLEX</span>
+    <ul class="foot__links">
+      <li><a href="https://open.spotify.com/artist/6dYNLgK4Zt7mfM3GdxnUAr" target="_blank" rel="noopener">Spotify</a></li>
+      <li><a href="https://music.apple.com/us/artist/ri-flex/1630501943" target="_blank" rel="noopener">Apple Music</a></li>
+      <li><a href="https://instagram.com/ri_flex" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.youtube.com/results?search_query=Ri-Flex+BASSHEAD" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="https://www.tiktok.com/search?q=Ri-Flex%20BASSHEAD" target="_blank" rel="noopener">TikTok</a></li>
+    </ul>
+    <p class="foot__small">© 2026 Ri-Flex · Built by Salty Code Studio</p>
+  </footer>
+
+  <!-- DOCKED PLAYER -->
+  <div class="player" id="player" aria-live="polite" hidden>
+    <img class="player__cover" id="pCover" alt="" />
+    <div class="player__info">
+      <p class="player__title" id="pTitle">—</p>
+      <p class="player__by" id="pBy">Ri-Flex</p>
+      <div class="player__bar" id="pBar"><i id="pProg"></i></div>
+    </div>
+    <button class="player__pp" id="pToggle" aria-label="Pause">❚❚</button>
+    <a class="player__sp" id="pSpotify" href="#" target="_blank" rel="noopener" aria-label="Open in Spotify">↗</a>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="app.js?v=22"></script>
+</body>
+</html>
