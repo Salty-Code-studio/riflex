@@ -18,12 +18,21 @@
   const ARTIST = SP + 'artist/6dYNLgK4Zt7mfM3GdxnUAr';
   const PV = 'https://p.scdn.co/mp3-preview/';
   const RELEASES = [
-    { id: 'basshead', title: 'BASSHEAD vol. 1', kind: 'Album', year: 2026, by: 'Ri-Flex ft. aug6st & Kaizzr', cover: 'assets/img/basshead-cover.jpg', spotify: ARTIST,
+    { id: 'basshead', title: 'BASSHEAD vol. 1', kind: 'Album', year: 2026, by: 'Ri-Flex ft. aug6st & Kaizzr', cover: 'assets/img/basshead-cover.jpg', spotify: 'https://music.apple.com/nl/album/basshead-feat-kaizzr/6775336358',
       tracks: [
-        { t: 'BASSHEAD', ft: 'Kaizzr', src: 'assets/audio/basshead.mp3' },
-        { t: 'LOW END PRINCESS' }, { t: 'BASS 4 BLOOD', ft: 'aug6st' }, { t: 'R.I.P. MY WALLET', ft: 'Kaizzr' },
-        { t: 'MY LIFE AMAZING' }, { t: 'PRESSURE', ft: 'aug6st' }, { t: 'CANT TELL ME SHIT' }, { t: 'ADDICTION', ft: 'aug6st' },
-        { t: 'DANGERZONE 1' }, { t: 'FIND ANOTHER WAYY' }, { t: 'BASS QUEEN' }, { t: 'WISH I HELD U MORE / OUTRO' }, { t: "808'S & HEARTBREAKS", ft: 'bonus' },
+        { t: 'BASSHEAD', ft: 'Kaizzr', src: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/cb/e5/5dcbe5cd-c236-9de3-19b7-0a979dd0b2f9/mzaf_16641051907677685563.plus.aac.p.m4a', sp: 'https://music.apple.com/nl/album/basshead-feat-kaizzr/6775336358?i=6775336360&uo=4' },
+        { t: 'LOW END PRINCESS', src: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/c1/46/76c146eb-52d1-5133-56b1-5b608ca5f05c/mzaf_12686272113031163696.plus.aac.p.m4a', sp: 'https://music.apple.com/nl/album/low-end-princess/6775336358?i=6775336361&uo=4' },
+        { t: 'BASS 4 BLOOD', ft: 'aug6st', src: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/f0/79/7bf0799b-e716-62df-2c91-f2fcec15fcdf/mzaf_12165804527937944056.plus.aac.p.m4a', sp: 'https://music.apple.com/nl/album/bass-4-blood-feat-aug6st/6775336358?i=6775336362&uo=4' },
+        { t: 'R.I.P. MY WALLET', ft: 'Kaizzr', src: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ef/1e/97/ef1e9727-2f45-0866-2909-4e5e89acc3fe/mzaf_10437495162889829185.plus.aac.p.m4a', sp: 'https://music.apple.com/nl/album/r-i-p-my-wallet-feat-kaizzr/6775336358?i=6775336363&uo=4' },
+        { t: 'MY LIFE AMAZING', src: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/ea/dc/2beadc67-4b9f-597f-6e04-cd660d87b163/mzaf_11413583747591146119.plus.aac.p.m4a', sp: 'https://music.apple.com/nl/album/my-life-amazing/6775336358?i=6775336364&uo=4' },
+        { t: 'PRESSURE', ft: 'aug6st', src: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/4e/3f/fe4e3f30-b9ae-a33f-5325-133c374fa916/mzaf_17758674746040236767.plus.aac.p.m4a', sp: 'https://music.apple.com/nl/album/pressure-feat-aug6st/6775336358?i=6775336365&uo=4' },
+        { t: 'CANT TELL ME SHIT', src: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/de/4d/a2de4d4e-ad22-c7a6-413e-00e231690152/mzaf_17080375360699547516.plus.aac.p.m4a', sp: 'https://music.apple.com/nl/album/cant-tell-me-shit/6775336358?i=6775336366&uo=4' },
+        { t: 'ADDICTION', ft: 'aug6st', src: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/41/d6/9441d6c6-f343-f054-b158-c8d7ceb4cff2/mzaf_16876951316521492120.plus.aac.p.m4a', sp: 'https://music.apple.com/nl/album/addiction-feat-aug6st/6775336358?i=6775336367&uo=4' },
+        { t: 'DANGERZONE 1', src: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/8a/ef/b38aef4b-550f-41a4-5eda-6b7ab7801dfd/mzaf_399902182977827796.plus.aac.p.m4a', sp: 'https://music.apple.com/nl/album/dangerzone-1/6775336358?i=6775336368&uo=4' },
+        { t: 'FIND ANOTHER WAYY', src: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/1b/e4/031be4f5-6f0a-cdfe-6d5d-53d0734f6272/mzaf_2972890043115367792.plus.aac.p.m4a', sp: 'https://music.apple.com/nl/album/find-another-wayy/6775336358?i=6775336369&uo=4' },
+        { t: 'BASS QUEEN', src: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/8f/70/3b8f7080-bab6-e9d8-6642-fa337470c042/mzaf_8438690078717336468.plus.aac.p.m4a', sp: 'https://music.apple.com/nl/album/bass-queen/6775336358?i=6775336371&uo=4' },
+        { t: 'WISH I HELD U MORE / OUTRO', src: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/8d/fe/0e8dfe94-1d19-4538-f807-ca7c01c06361/mzaf_1888340915477185229.plus.aac.p.m4a', sp: 'https://music.apple.com/nl/album/wish-i-held-u-more-outro/6775336358?i=6775336372&uo=4' },
+        { t: '808\'S & HEARTBREAKS', ft: 'bonus', src: 'https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/cc/9f/fccc9f38-33be-cc7a-cedb-0ace7ddf3ea5/mzaf_9648000109469558008.plus.aac.p.m4a', sp: 'https://music.apple.com/nl/album/808s-heartbreaks-bonus/6775336358?i=6775336373&uo=4' },
       ] },
     { id: 'salt-life', title: 'SALT LIFE', kind: 'Single', year: 2026, by: 'Ri-Flex, dillone stallone', cover: 'assets/covers/salt-life.jpg', spotify: SP + 'track/77XBlEj5YdPvVJosYv3mGF',
       tracks: [{ t: 'SALT LIFE', ft: 'dillone stallone', src: PV + '3f7561970248aadbd7102dba72e137da9324c8b3', sp: SP + 'track/77XBlEj5YdPvVJosYv3mGF' }] },
@@ -54,7 +63,9 @@
 
   /* ---------------- player ---------------- */
   const audio = new Audio();
+  audio.crossOrigin = 'anonymous'; // lets the EQ process the previews
   audio.preload = 'none';
+  audio.volume = .5; // site volume 50%
   const P = { el: $('#player'), cover: $('#pCover'), title: $('#pTitle'), by: $('#pBy'), prog: $('#pProg'), bar: $('#pBar'), toggle: $('#pToggle'), sp: $('#pSpotify') };
   let current = null; // "releaseId:index"
 
@@ -65,6 +76,7 @@
     if (current === key) { audio.paused ? audio.play() : audio.pause(); return; }
     current = key;
     audio.src = tr.src;
+    initEQ();
     audio.play().catch(() => {});
     P.cover.src = rel.cover;
     P.title.textContent = tr.t;
@@ -82,7 +94,7 @@
     $$('.tracks li').forEach(li => li.classList.toggle('is-playing', li.dataset.key === current && playing));
     const deckRel = deck.dataset.rel, onDeck = !!deckRel && !!current?.startsWith(deckRel + ':');
     deck.classList.toggle('is-playing', onDeck && playing);
-    if (!seq && !scratch.active) {
+    if (!seq && !scratch.active && !armDrag) {
       deck.classList.toggle('is-spinning', onDeck && playing);
       onDeck && playing ? sfx.crackle(.05) : sfx.crackle(0);
       sfx.hum(onDeck && playing);
@@ -106,18 +118,42 @@
     if (b) play(b.dataset.play);
   });
 
-  /* ---------------- 0 · gate ---------------- */
-  const gate = $('#gate');
-  let lenis = null;
-  function closeGate(withSound) {
-    store.set('rf_entered', '1');
-    if (withSound) play('basshead:0');
-    if (reduce || !window.gsap) { gate.hidden = true; lenis?.start(); heroIn(); return; }
-    gsap.to(gate, { clipPath: 'inset(0 0 100% 0)', duration: .9, ease: 'expo.inOut', onComplete: () => { gate.hidden = true; lenis?.start(); } });
-    heroIn(.35);
+  /* ---------------- 0 · loading screen ---------------- */
+  const loader = $('#loader');
+  let lenis = null, loaderDone = false;
+  function runLoader() {
+    const done = () => { if (loaderDone) return; loaderDone = true; loader.hidden = true; lenis?.start(); heroIn(.05); };
+    if (reduce || !window.gsap) {
+      $('#crtEnter').classList.add('is-on'); $('#crtEnter').style.opacity = 1; $('#loadPct').textContent = '100';
+      $('#enterSound').onclick = () => { play('basshead:10'); done(); };
+      $('#enterQuiet').onclick = done;
+      return;
+    }
+    lenis?.stop();
+    const pct = $('#loadPct'), scr = $('#crtScreen'), enter = $('#crtEnter'), n = { v: 0 };
+    // 1 · power on and load, then wait for a click
+    const tl = gsap.timeline();
+    tl.fromTo(scr, { scaleY: .006, scaleX: .6, filter: 'brightness(3)' }, { scaleY: 1, scaleX: 1, filter: 'brightness(1)', duration: .35, ease: 'power3.out' })
+      .from('.crt__center > *', { opacity: 0, y: 10, duration: .35, stagger: .07 }, .2)
+      .from(['.crt__ghost', '.crt__grid', '.crt__codes li', '.crt__ticks', '.crt__side li'], { opacity: 0, duration: .4, stagger: .03 }, .25)
+      .to(n, { v: 100, duration: 1.3, ease: 'power1.inOut', onUpdate: () => { pct.textContent = String(Math.round(n.v)).padStart(2, '0'); } }, .2)
+      .to(scr, { opacity: .55, duration: .05, yoyo: true, repeat: 3 }, .9)
+      .to('.crt__count', { opacity: 0, duration: .25 }, 1.55)
+      .add(() => { enter.classList.add('is-on'); $('#enterSound').focus({ preventScroll: true }); }, 1.55)
+      .to(enter, { opacity: 1, y: 0, duration: .3, ease: 'power2.out' }, 1.55);
+    // 2 · on enter: power off like an old TV
+    const leave = withSound => {
+      if (loaderDone || leave.busy) return; leave.busy = true;
+      if (withSound) play('basshead:10');
+      tl.progress(1);
+      gsap.timeline({ onComplete: done })
+        .to(scr, { scaleY: .006, filter: 'brightness(4)', duration: .28, ease: 'power2.in' })
+        .to(scr, { scaleX: 0, duration: .2, ease: 'power2.in' })
+        .to(loader, { opacity: 0, duration: .3 });
+    };
+    $('#enterSound').addEventListener('click', e => { e.stopPropagation(); leave(true); });
+    $('#enterQuiet').addEventListener('click', e => { e.stopPropagation(); leave(false); });
   }
-  $('#gateEnter').addEventListener('click', () => closeGate(true));
-  $('#gateSkip').addEventListener('click', () => closeGate(false));
 
   /* ---------------- nav + links sheet ---------------- */
   const nav = $('#nav'), sheet = $('#sheet');
@@ -228,8 +264,8 @@
   const wall = $('#wall'), deck = $('#deck');
   const archive = [...RELEASES].sort((a, b) => b.year - a.year);
   // artwork sleeves fill the gaps between his releases
-  const ART = ['speaker-collage-portrait.webp', 'star-silhouette-smoke.webp', 'speaker-cable-still-life.webp', 'torn-paper-banknote-eyes.webp', 'halftone-collage-white-fit.webp'];
-  const pattern = [1, 1, 0, 1, 1, 0, 1, 1, 1, 1, 0, 1, 0, 1, 1, 0]; // 1 = record, 0 = artwork
+  const ART = ['speaker-collage-portrait.webp', 'star-silhouette-smoke.webp', 'speaker-cable-still-life.webp', 'halftone-collage-white-fit.webp'];
+  const pattern = [1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 0, 1, 1, 1, 0]; // 5 × 3 wall · 1 = record, 0 = artwork
   let ri = 0, ai = 0;
   pattern.forEach(p => {
     if (p && ri < archive.length) {
@@ -246,6 +282,20 @@
       wall.appendChild(a);
     }
   });
+
+  // size the wall so all 15 sleeves sit in a 5 × 3 block exactly as tall as the turntable
+  function fitWall() {
+    if (innerWidth < 760) { wall.style.gridTemplateColumns = ''; wall.style.width = ''; wall.style.flex = ''; return; }
+    const cs = getComputedStyle(wall), pad = parseFloat(cs.paddingTop) * 2, gap = parseFloat(cs.rowGap) || 10;
+    const grid = wall.parentElement, wrap = deck.parentElement;
+    const avail = grid.getBoundingClientRect().width - wrap.getBoundingClientRect().width - (parseFloat(getComputedStyle(grid).columnGap) || 40);
+    let tile = (wrap.getBoundingClientRect().height - pad - gap * 2) / 3;
+    tile = Math.min(tile, (avail - pad - gap * 4) / 5);
+    wall.style.gridTemplateColumns = `repeat(5, ${Math.floor(tile)}px)`;
+    wall.style.width = 'max-content'; wall.style.flex = 'none';
+  }
+  new ResizeObserver(fitWall).observe(deck.parentElement);
+  addEventListener('resize', fitWall);
 
   function loadRecord(id, fromRect) {
     const r = byId[id];
@@ -293,10 +343,11 @@
 
   /* ---------------- turntable: sound fx, tonearm, pitch, start/stop ---------------- */
   const sfx = (() => {
-    let ac, noise, crackleSrc, crackleGain;
+    let ac, master, noise, crackleSrc, crackleGain;
     const ctx = () => {
       if (!ac) { const C = window.AudioContext || window.webkitAudioContext; if (!C) return null; ac = new C(); }
       if (ac.state === 'suspended') ac.resume();
+      if (!master) { master = ac.createGain(); master.gain.value = .5; master.connect(ac.destination); }
       if (!noise) {
         noise = ac.createBuffer(1, ac.sampleRate * 2, ac.sampleRate);
         const d = noise.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
@@ -308,14 +359,14 @@
       const t = c.currentTime, src = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain();
       src.buffer = noise; f.type = type; f.frequency.value = freq; f.Q.value = q;
       g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.0001, t + dur);
-      src.connect(f).connect(g).connect(c.destination); src.start(t); src.stop(t + dur + .05);
+      src.connect(f).connect(g).connect(master); src.start(t); src.stop(t + dur + .05);
     };
     const tone = (f0, f1, dur, vol, type = 'sine') => {
       const c = ctx(); if (!c) return;
       const t = c.currentTime, o = c.createOscillator(), g = c.createGain();
       o.type = type; o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(f1, t + dur);
       g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(.0001, t + dur);
-      o.connect(g).connect(c.destination); o.start(t); o.stop(t + dur + .05);
+      o.connect(g).connect(master); o.start(t); o.stop(t + dur + .05);
     };
     return {
       ctx,
@@ -326,12 +377,12 @@
         const t = c.currentTime, src = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain();
         src.buffer = noise; src.loop = true; f.type = 'bandpass'; f.frequency.setValueAtTime(500, t); f.frequency.linearRampToValueAtTime(900, t + dur); f.Q.value = 6;
         g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.05, t + .15); g.gain.linearRampToValueAtTime(0, t + dur);
-        src.connect(f).connect(g).connect(c.destination); src.start(t); src.stop(t + dur + .05);
+        src.connect(f).connect(g).connect(master); src.start(t); src.stop(t + dur + .05);
       },
       hum(on) {                                                                              // motor + mains hum
         const c = on ? ctx() : ac; if (!c) return;
         if (on && !this._hum) {
-          const g = c.createGain(); g.gain.value = 0; g.connect(c.destination);
+          const g = c.createGain(); g.gain.value = 0; g.connect(master);
           [[50, 1], [100, .5], [150, .2]].forEach(([f, v]) => { const o = c.createOscillator(), og = c.createGain(); o.frequency.value = f; og.gain.value = v; o.connect(og).connect(g); o.start(); });
           this._hum = g;
         }
@@ -347,7 +398,7 @@
           crackleSrc = c.createBufferSource(); crackleSrc.buffer = b; crackleSrc.loop = true;
           const hp = c.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 700;
           crackleGain = c.createGain(); crackleGain.gain.value = 0;
-          crackleSrc.connect(hp).connect(crackleGain).connect(c.destination); crackleSrc.start();
+          crackleSrc.connect(hp).connect(crackleGain).connect(master); crackleSrc.start();
         }
         if (crackleGain) crackleGain.gain.setTargetAtTime(level, c.currentTime, .15);
       },
@@ -364,7 +415,7 @@
   };
   const angleFor = radius => { let lo = 0, hi = 60; for (let i = 0; i < 40; i++) { const m = (lo + hi) / 2; tipDist(m) > radius ? lo = m : hi = m; } return (lo + hi) / 2; };
   const ARM_REST = -3, ARM_PLAY = angleFor(318), ARM_END = angleFor(140); // lead-in groove → run-out near the label
-  let armOn = false, seq = null;
+  let armOn = false, seq = null, armDrag = null;
   if (window.gsap) gsap.set(arm, { svgOrigin: '860 130', rotation: ARM_REST });
   const lift = (tl, at) => tl.to(arm, { scale: 1.035, duration: .35, ease: 'power2.out' }, at).to(armFx, { attr: { dx: -26, dy: 32, stdDeviation: 14 }, duration: .35 }, at);
   const lower = (tl, at) => tl.to(arm, { scale: 1, duration: .45, ease: 'power2.in' }, at).to(armFx, { attr: { dx: -14, dy: 18, stdDeviation: 9 }, duration: .45 }, at);
@@ -372,7 +423,7 @@
   // while the deck plays, the stylus tracks inward with the song
   function trackArm() {
     requestAnimationFrame(trackArm);
-    if (!armOn || seq || !window.gsap || !deck.dataset.rel || !current?.startsWith(deck.dataset.rel + ':')) return;
+    if (!armOn || seq || armDrag || !window.gsap || !deck.dataset.rel || !current?.startsWith(deck.dataset.rel + ':')) return;
     const dur = audio.duration; if (!dur || !isFinite(dur)) return;
     const t = scratch.active && scratch.live ? scratch.pos / sfx.ctx().sampleRate : audio.currentTime;
     gsap.set(arm, { rotation: ARM_PLAY + (ARM_END - ARM_PLAY) * Math.min(1, t / dur) });
@@ -463,6 +514,178 @@
   audio.addEventListener('loadedmetadata', () => setPitch(pitchVal)); // keep pitch across tracks
 
 
+
+
+  /* ---------------- tonearm by hand ----------------
+     Lift it, swing it, drop it anywhere on the record to start from there.
+     Put it back on the rest to stop. */
+  const armSvg = $('.tonearm');
+  const svgPoint = e => { const pt = armSvg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY; return pt.matrixTransform(armSvg.getScreenCTM().inverse()); };
+  const pointerAngle = e => { const p = svgPoint(e); return Math.atan2(p.y - PIVOT[1], p.x - PIVOT[0]) * 180 / Math.PI; };
+  const armMin = ARM_REST, armMax = ARM_END + 2;
+  arm.addEventListener('pointerdown', e => {
+    if (!window.gsap) return;
+    e.preventDefault(); e.stopPropagation();
+    try { arm.setPointerCapture(e.pointerId); } catch {}
+    seq?.kill(); seq = null;
+    const onDeck = deck.dataset.rel && current?.startsWith(deck.dataset.rel + ':');
+    armDrag = { a0: pointerAngle(e), r0: gsap.getProperty(arm, 'rotation'), wasPlaying: onDeck && !audio.paused };
+    if (armOn) { sfx.click(.15); sfx.crackle(0); if (onDeck) audio.pause(); } // needle leaves the groove
+    armOn = false;
+    arm.classList.add('is-held');
+    const tl = gsap.timeline(); lift(tl, 0);
+  });
+  arm.addEventListener('pointermove', e => {
+    if (!armDrag) return;
+    let d = pointerAngle(e) - armDrag.a0; if (d > 180) d -= 360; if (d < -180) d += 360;
+    gsap.set(arm, { rotation: Math.max(armMin, Math.min(armMax, armDrag.r0 + d)) });
+  });
+  const armRelease = () => {
+    if (!armDrag) return;
+    armDrag = null;
+    arm.classList.remove('is-held');
+    const rot = gsap.getProperty(arm, 'rotation');
+    const tl = gsap.timeline();
+    if (rot >= ARM_PLAY - 1.5 && deck.dataset.rel) {
+      // drop the needle here: seek to the matching spot in the song
+      const frac = Math.max(0, Math.min(1, (rot - ARM_PLAY) / (ARM_END - ARM_PLAY)));
+      const rel = deck.dataset.rel, key = rel + ':0';
+      startTable();
+      lower(tl, 0);
+      tl.add(() => {
+        sfx.drop(); sfx.crackle(.4); armOn = true;
+        const seekPlay = () => { if (audio.duration) audio.currentTime = frac * audio.duration; audio.play().catch(() => {}); sfx.crackle(.05); };
+        if (current?.startsWith(rel + ':')) seekPlay();
+        else { current = null; play(key); audio.addEventListener('loadedmetadata', () => { audio.currentTime = frac * audio.duration; }, { once: true }); }
+      }, .4);
+    } else if (rot >= ARM_PLAY - 1.5) {
+      lower(tl, 0); tl.add(() => sfx.drop(), .4); // needle on the bare mat
+    } else {
+      // back to the rest: stop
+      tl.to(arm, { rotation: ARM_REST, duration: .5, ease: 'power2.out' }, 0);
+      lower(tl, .3);
+      tl.add(() => { sfx.click(.2); deck.classList.remove('is-spinning'); sfx.hum(false); sync(); }, .75);
+    }
+  };
+  arm.addEventListener('pointerup', armRelease);
+  arm.addEventListener('pointercancel', armRelease);
+  arm.addEventListener('keydown', e => { // keyboard: Enter drops onto / lifts off the record
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    e.preventDefault();
+    if (armOn) armHome(); else if (deck.dataset.rel) dropNeedle(deck.dataset.rel);
+  });
+
+  /* ---------------- equaliser ---------------- */
+  const EQ = { ready: false, bands: {}, lp: null, vals: { low: 0, mid: 0, high: 0 } };
+  function initEQ() {
+    if (EQ.ready) return;
+    const c = sfx.ctx(); if (!c) return;
+    try {
+      const src = c.createMediaElementSource(audio);
+      const mk = (type, f, q) => { const n = c.createBiquadFilter(); n.type = type; n.frequency.value = f; if (q) n.Q.value = q; return n; };
+      EQ.bands.low = mk('lowshelf', 120); EQ.bands.mid = mk('peaking', 1000, .9); EQ.bands.high = mk('highshelf', 6000);
+      EQ.lp = mk('lowpass', 20000, .7);
+      src.connect(EQ.bands.low).connect(EQ.bands.mid).connect(EQ.bands.high).connect(EQ.lp).connect(c.destination);
+      // level meter taps the output, left and right
+      const split = c.createChannelSplitter(2);
+      EQ.meters = [0, 1].map(ch => { const a = c.createAnalyser(); a.fftSize = 1024; split.connect(a, ch); return a; });
+      EQ.lp.connect(split);
+      EQ.spec = c.createAnalyser(); EQ.spec.fftSize = 4096; EQ.spec.smoothingTimeConstant = .72;
+      EQ.lp.connect(EQ.spec);
+      EQ.ready = true;
+      Object.entries(EQ.vals).forEach(([b, v]) => setBand(b, v));
+    } catch (e) { /* EQ unavailable: audio keeps playing directly */ }
+  }
+  // VU meter: 16 LEDs per channel (bottom → top), -48 dB → 0 dB, with peak hold
+  const VU_N = 16, vuBars = ['#vuL', '#vuR'].map(id => { const el = $(id); el.innerHTML = '<i></i>'.repeat(VU_N); return [...el.children]; });
+  const vuState = [{ lvl: 0, peak: 0, hold: 0 }, { lvl: 0, peak: 0, hold: 0 }];
+  // spectrum: one LED column per band, 50 Hz → 20 kHz
+  const BANDS = [50, 100, 200, 400, 800, 1600, 3200, 6400, 12500, 20000];
+  const specEl = $('#spec');
+  specEl.innerHTML = BANDS.map(f => `<div class="vu"><div class="vu__bar">${'<i></i>'.repeat(VU_N)}</div><span>${f >= 10000 ? Math.floor(f / 1000) + 'k' : f >= 1000 ? String(f / 1000).replace('.', 'k') : f}</span></div>`).join('');
+  const specBars = $$('.vu__bar', specEl).map(b => [...b.children]);
+  const specState = BANDS.map(() => ({ lvl: 0, peak: 0, hold: 0 }));
+  let specBuf = null;
+  const paint = (leds, st, target) => {
+    st.lvl = target > st.lvl ? target : st.lvl * .88 + target * .12;
+    if (st.lvl >= st.peak) { st.peak = st.lvl; st.hold = 30; } else if (st.hold-- <= 0) st.peak = Math.max(0, st.peak - .012);
+    const n = Math.round(st.lvl * VU_N), pk = Math.min(VU_N - 1, Math.round(st.peak * VU_N) - 1);
+    leds.forEach((led, i) => { led.className = i < n ? (i >= 14 ? 'on clip' : i >= 11 ? 'on hot' : 'on') : (i === pk && st.peak > .05 ? 'peak' : ''); });
+  };
+  function specLoop() {
+    requestAnimationFrame(specLoop);
+    const a = EQ.spec;
+    if (!a) { specBars.forEach((l, i) => paint(l, specState[i], 0)); return; }
+    if (!specBuf) specBuf = new Uint8Array(a.frequencyBinCount);
+    a.getByteFrequencyData(specBuf);
+    const hz = a.context.sampleRate / a.fftSize;
+    BANDS.forEach((f, i) => {
+      const lo = Math.max(1, Math.floor(f / Math.SQRT2 / hz)), hi = Math.min(specBuf.length - 1, Math.ceil(Math.min(f * Math.SQRT2, 21000) / hz));
+      let sum = 0; for (let b = lo; b <= hi; b++) sum += specBuf[b];
+      const v = sum / (hi - lo + 1) / 255 + Math.log2(f / 50) * .035; // gentle tilt so highs stay visible
+      paint(specBars[i], specState[i], Math.max(0, Math.min(1, (v - .12) / .8)));
+    });
+  }
+  requestAnimationFrame(specLoop);
+  const vuBuf = new Float32Array(1024);
+  function vuLoop() {
+    requestAnimationFrame(vuLoop);
+    vuBars.forEach((leds, ch) => {
+      let target = 0;
+      if (EQ.meters) {
+        EQ.meters[ch].getFloatTimeDomainData(vuBuf);
+        let sum = 0; for (let i = 0; i < vuBuf.length; i++) sum += vuBuf[i] * vuBuf[i];
+        const db = 20 * Math.log10(Math.sqrt(sum / vuBuf.length) + 1e-9);
+        target = Math.max(0, Math.min(1, (db + 48) / 48));
+      }
+      const st = vuState[ch];
+      st.lvl = target > st.lvl ? target : st.lvl * .9 + target * .1;               // fast attack, slow fall
+      if (st.lvl >= st.peak) { st.peak = st.lvl; st.hold = 40; } else if (st.hold-- <= 0) st.peak = Math.max(0, st.peak - .01);
+      const n = Math.round(st.lvl * VU_N), pk = Math.min(VU_N - 1, Math.round(st.peak * VU_N) - 1);
+      leds.forEach((led, i) => {
+        led.className = i < n ? (i >= 14 ? 'on clip' : i >= 11 ? 'on hot' : 'on') : (i === pk && st.peak > .05 ? 'peak' : '');
+      });
+    });
+  }
+  requestAnimationFrame(vuLoop);
+
+  const knobs = Object.fromEntries($$('.knob').map(k => [k.dataset.band, k]));
+  function setBand(band, v, fromUser) {
+    v = Math.max(-12, Math.min(12, Math.round(v)));
+    EQ.vals[band] = v;
+    const k = knobs[band];
+    k.querySelector('.knob__dial').style.setProperty('--r', (v / 12) * 135 + 'deg');
+    k.querySelector('output').textContent = (v > 0 ? '+' : '') + v;
+    k.setAttribute('aria-valuenow', v);
+    if (EQ.ready) EQ.bands[band].gain.setTargetAtTime(v, sfx.ctx().currentTime, .03);
+    if (fromUser) markPreset(null);
+  }
+  const PRESETS = { flat: [0, 0, 0, 20000], bass: [9, -1, 1, 20000], club: [6, -3, 5, 20000], lofi: [3, 1, -9, 3200] };
+  function markPreset(name) { $$('.eq__presets button').forEach(b => b.classList.toggle('is-on', b.dataset.preset === name)); }
+  function applyPreset(name) {
+    const [l, m, h, cut] = PRESETS[name];
+    setBand('low', l); setBand('mid', m); setBand('high', h);
+    if (EQ.ready) EQ.lp.frequency.setTargetAtTime(cut, sfx.ctx().currentTime, .05);
+    EQ.cut = cut;
+    markPreset(name);
+    sfx.click(.12);
+  }
+  $$('.eq__presets button').forEach(b => b.addEventListener('click', () => { initEQ(); applyPreset(b.dataset.preset); }));
+  Object.entries(knobs).forEach(([band, k]) => {
+    let y0 = null, v0 = 0;
+    k.addEventListener('pointerdown', e => { e.preventDefault(); y0 = e.clientY; v0 = EQ.vals[band]; try { k.setPointerCapture(e.pointerId); } catch {} });
+    k.addEventListener('pointermove', e => { if (y0 !== null) setBand(band, v0 + (y0 - e.clientY) / 6, true); });
+    const end = () => { if (y0 !== null) sfx.click(.06); y0 = null; };
+    k.addEventListener('pointerup', end); k.addEventListener('pointercancel', end);
+    k.addEventListener('dblclick', () => setBand(band, 0, true));
+    k.addEventListener('wheel', e => { e.preventDefault(); setBand(band, EQ.vals[band] - Math.sign(e.deltaY), true); }, { passive: false });
+    k.addEventListener('keydown', e => {
+      if (e.key === 'ArrowUp' || e.key === 'ArrowRight') { e.preventDefault(); setBand(band, EQ.vals[band] + 1, true); }
+      if (e.key === 'ArrowDown' || e.key === 'ArrowLeft') { e.preventDefault(); setBand(band, EQ.vals[band] - 1, true); }
+      if (e.key === '0') setBand(band, 0, true);
+    });
+  });
+
   /* ---------------- scratching ----------------
      Grab the record: the track is decoded into memory and played by an
      AudioWorklet that follows your hand, forwards, backwards or held still. */
@@ -485,8 +708,8 @@
     const url = URL.createObjectURL(new Blob([WORKLET], { type: 'application/javascript' }));
     scratch.ready = c.audioWorklet.addModule(url).then(() => {
       scratch.node = new AudioWorkletNode(c, 'scratch', { outputChannelCount: [2] });
-      const g = c.createGain(); g.gain.value = .9;
-      scratch.node.connect(g).connect(c.destination);
+      const g = c.createGain(); g.gain.value = .45; // matches 50% site volume
+      scratch.node.connect(g).connect(EQ.ready ? EQ.bands.low : c.destination);
       scratch.node.port.onmessage = e => { scratch.pos = e.data; };
     });
     return scratch.ready;
@@ -726,6 +949,5 @@
   }
 
   // entry
-  if (store.get('rf_entered')) { gate.hidden = true; heroIn(.1); }
-  else { lenis?.stop(); gate.querySelector('#gateEnter').focus(); }
+  runLoader();
 })();
